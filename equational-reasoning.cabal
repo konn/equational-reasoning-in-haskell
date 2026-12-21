@@ -15,7 +15,7 @@ copyright: (c) Hiromi ISHII 2013-2020
 category: Math
 build-type: Simple
 tested-with:
-  ghc ==9.2.8 || ==9.4.8 || ==9.6.5 || ==9.8.4 || ==9.10.1 || ==9.12.2 || ==9.14.1
+  ghc ==9.2.8 || ==9.4.8 || ==9.6.7 || ==9.8.4 || ==9.10.3 || ==9.12.5 || ==9.14.2
 
 extra-doc-files:
   Changelog.md
